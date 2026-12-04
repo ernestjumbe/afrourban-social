@@ -1,0 +1,28 @@
+{
+  "category": "News",
+  "kicker": "Diaspora · 4 Dec 2026",
+  "hook": "The most striking fact or number sits here",
+  "beats": [
+    {
+      "title": "What happened",
+      "body": "Who, what and when, in one or two plain sentences.",
+      "photo": ""
+    },
+    {
+      "title": "Why it matters",
+      "body": "What this means for Africans and the diaspora, especially in Scandinavia.",
+      "photo": ""
+    },
+    {
+      "title": "What's next",
+      "body": "The stakes, or what to watch for in the coming weeks.",
+      "photo": ""
+    }
+  ],
+  "source": "Source: [Outlet], [Outlet]",
+  "outro": "What do you think? Tell us in the comments.",
+  "cta": "Follow Afrourban for more",
+  "hookSeconds": 3,
+  "secondsPerBeat": 5,
+  "music": ""
+}

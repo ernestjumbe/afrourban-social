@@ -10,6 +10,7 @@
   "private": true,
   "dependencies": {
     "@remotion/cli": "4.0.548",
+    "@remotion/google-fonts": "4.0.548",
     "@remotion/zod-types": "4.0.548",
     "react": "19.3.1",
     "react-dom": "19.3.1",
@@ -28,7 +29,11 @@
     "dev": "remotion studio",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
-    "lint": "eslint src && tsc"
+    "lint": "eslint src && tsc",
+    "render:single": "remotion still SinglePost out/single.png --props=data/single-news.json",
+    "render:carousel": "remotion render Carousel out/carousel --sequence --image-format=png --props=data/carousel-ghana.json",
+    "render:reel": "remotion render Reel out/reel.mp4 --crf=18 --props=data/reel-quiz.json",
+    "render:news-reel": "remotion render NewsReel out/news-reel.mp4 --crf=18 --props=data/reel-news.json"
   },
   "allowScripts": {
     "esbuild": false

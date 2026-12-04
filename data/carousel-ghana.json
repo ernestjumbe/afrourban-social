@@ -1,0 +1,28 @@
+{
+  "slides": [
+    {
+      "type": "question",
+      "label": "Africa trivia · Independence",
+      "question": "In which year did Ghana become independent?",
+      "hint": "Think you know? Swipe for the options."
+    },
+    {
+      "type": "options",
+      "label": "Pick one",
+      "options": [
+        "1952",
+        "1957",
+        "1960",
+        "1963"
+      ],
+      "footer": "Comment your answer, then swipe."
+    },
+    {
+      "type": "answer",
+      "label": "Answer",
+      "answer": "1957",
+      "explanation": "Ghana became independent on 6 March 1957, led by Kwame Nkrumah.",
+      "cta": "Play the full quiz in the Afrourban app"
+    }
+  ]
+}
